@@ -8,7 +8,7 @@ public class LevelController : MonoBehaviour
     Monster[] _monsters;
     void OnEnable()
     {
-        _monsters = FindObjectsOfType<Monster>();
+        _monsters = FindObjectsByType<Monster>(FindObjectsSortMode.None);
     }
     void Update()
     {
